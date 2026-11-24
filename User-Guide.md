@@ -16,9 +16,9 @@ The application offers three ways to interact with the solver:
 Run via: `streamlit run src/ui/web_gui.py`
 
 ### Getting Started
-1.  **Language**: Toggle between **English** and **Chinese** at the top of the sidebar.
-2.  **Select Your Server**: Choose between CN, GL-CN, GL-EN, or KR.
-    - *Note: GL-EN uses English names for pets and tasks.*
+1.  **Language**: Choose **简体中文**, **English** or **日本語** at the top of the sidebar.
+2.  **Select Your Server**: Choose GL-CN, GL-EN, GL-JP, or KR.
+    - *Note: each server shows pet and task names in its own language (GL-CN Traditional Chinese, GL-EN English, GL-JP Japanese).*
 3.  **Choose a Job Batch**: Select the current active job list from the dropdown.
 4.  **Identify Your Pets**:
     -   **Owned Pets**: Check the boxes for pets you have. Organized in a 2-column grid.
@@ -39,7 +39,7 @@ Run via: `python -m src.ui.gui`
 This is a simple version of the tool that runs as a standard window on your computer.
 
 ### How to Use
-1.  **Server & Job**: Select the server and the job file at the top.
+1.  **Server & Missions**: Select the server and the mission update (one file per game update, shared by all servers) at the top.
 2.  **Selection**: 
     -   Highlight pets in the "Owned" list.
     -   In the "Farm" table, **double-click** the "Count" column to enter borrowable copies.
